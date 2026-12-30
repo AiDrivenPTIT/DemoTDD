@@ -1,0 +1,17 @@
+> test
+> node --test
+
+✔ đặt chồng giờ cùng phòng bị từ chối, lịch cũ còn nguyên (90.6492ms)
+✔ hai lịch liền kề được nhận (29.9097ms)
+✔ hủy lịch chưa bắt đầu thì thành công (200) (86.3231ms)
+✔ hủy lịch đúng giờ bắt đầu bị từ chối (409), giữ nguyên Đã đặt (37.6589ms)
+✔ hủy lịch đã qua bị từ chối (409), giữ nguyên Đã đặt (20.7121ms)
+✔ hủy lịch không tồn tại trả 404 (11.8119ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 408.1231
