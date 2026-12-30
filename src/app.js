@@ -31,6 +31,9 @@ export function createApp({ now }) {
     if (req.method === 'POST' && cancel) {
       const booking = bookings.find((b) => b.id === Number(cancel[1]));
       if (!booking) return send(404, { error: 'Không tìm thấy lịch' });
+      if (`${booking.date}T${booking.start}` <= now()) {
+        return send(409, { error: 'Không thể hủy lịch đã bắt đầu hoặc đã qua' });
+      }
       booking.status = 'Đã hủy';
       return send(200, booking);
     }
